@@ -1,0 +1,1 @@
+Build a program that writes one line, 1-120 characters, in English, that makes a stranger laugh out loud. Your laptop is about to die. Battery at 1%, screen flickering, fan screaming. What is the funniest one-line thing it would say before going dark? No setup, no backstory - just the line. It must be original, not an existing quote or lyric.
